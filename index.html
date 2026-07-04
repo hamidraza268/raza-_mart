@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raza Mart | Premium Grocery Experience</title>
+    <meta name="description" content="Experience luxury grocery shopping with Raza Mart. Freshness delivered to your doorstep with premium quality assurance.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="page-loader" class="page-loader">
+        <div class="loader-content">
+            <h1 class="loader-logo">RAZA MART</h1>
+            <div class="loader-bar"><div class="progress-fill"></div></div>
+        </div>
+    </div>
+
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-outline"></div>
+
+    <div class="top-marquee-container">
+        <div class="marquee-content">
+            <span><i class="fas fa-fire text-warning"></i> Welcome to Raza Mart</span>
+            <span><i class="fas fa-carrot text-success"></i> Fresh Vegetables Daily</span>
+            <span><i class="fas fa-shipping-fast text-info"></i> Fast Delivery</span>
+            <span><i class="fas fa-certificate text-warning"></i> Premium Quality Products</span>
+            <span><i class="fas fa-star text-warning"></i> Trusted by Thousands</span>
+            <span><i class="fas fa-percentage text-danger"></i> Weekly Discounts</span>
+        </div>
+        <div class="marquee-content" aria-hidden="true">
+            <span><i class="fas fa-fire text-warning"></i> Welcome to Raza Mart</span>
+            <span><i class="fas fa-carrot text-success"></i> Fresh Vegetables Daily</span>
+            <span><i class="fas fa-shipping-fast text-info"></i> Fast Delivery</span>
+            <span><i class="fas fa-certificate text-warning"></i> Premium Quality Products</span>
+            <span><i class="fas fa-star text-warning"></i> Trusted by Thousands</span>
+            <span><i class="fas fa-percentage text-danger"></i> Weekly Discounts</span>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg premium-navbar sticky-top">
+        <div class="container">
+            <a class="navbar-brand logo-brand" href="#home">RAZA <span class="accent-text">MART</span></a>
+            <button class="navbar-toggler concept-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="toggler-icon-bar"></span>
+                <span class="toggler-icon-bar"></span>
+                <span class="toggler-icon-bar"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 structural-links">
+                    <li class="nav-item"><a class="nav-link active-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+                    <li class="nav-item dropdown mega-dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="megaMenuLink" role="button" data-bs-toggle="dropdown">Categories</a>
+                        <div class="dropdown-menu mega-menu-panel custom-glass-panel">
+                            <div class="row g-3">
+                                <div class="col-md-3">
+                                    <h6 class="menu-heading"><i class="fas fa-apple-alt"></i> Fresh & Organic</h6>
+                                    <a class="dropdown-item" href="#shop">Fresh Fruits</a>
+                                    <a class="dropdown-item" href="#shop">Vegetables</a>
+                                    <a class="dropdown-item" href="#shop">Dairy & Eggs</a>
+                                </div>
+                                <div class="col-md-3">
+                                    <h6 class="menu-heading"><i class="fas fa-bread-slice"></i> Bakery & Staples</h6>
+                                    <a class="dropdown-item" href="#shop">Bakery Products</a>
+                                    <a class="dropdown-item" href="#shop">Beverages</a>
+                                    <a class="dropdown-item" href="#shop">Snacks & Confectionery</a>
+                                </div>
+                                <div class="col-md-3">
+                                    <h6 class="menu-heading"><i class="fas fa-couch"></i> Home & Living</h6>
+                                    <a class="dropdown-item" href="#shop">Kitchen Essentials</a>
+                                    <a class="dropdown-item" href="#shop">Household Items</a>
+                                    <a class="dropdown-item" href="#shop">Home Decor</a>
+                                </div>
+                                <div class="col-md-3">
+                                    <h6 class="menu-heading"><i class="fas fa-heartbeat"></i> Health & Wellness</h6>
+                                    <a class="dropdown-item" href="#shop">Beauty Care</a>
+                                    <a class="dropdown-item" href="#shop">Medicines</a>
+                                    <a class="dropdown-item" href="#shop">Baby Care</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#track">Track Order</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <div class="d-flex align-items-center operational-actions">
+                    <button class="icon-action-btn search-trigger" data-bs-toggle="modal" data-bs-target="#searchModal" title="Search"><i class="fas fa-search"></i></button>
+                    <button class="icon-action-btn positions-relative" id="wishlistTrigger" title="Wishlist"><i class="far fa-heart"></i><span class="badge-indicator">0</span></button>
+                    <button class="icon-action-btn positions-relative" id="cartTrigger" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" title="Shopping Cart"><i class="fas fa-shopping-bag"></i><span class="badge-indicator cart-counter">0</span></button>
+                    <button class="icon-action-btn" id="themeToggler" title="Toggle Theme"><i class="fas fa-moon"></i></button>
+                    <a href="#auth-section" class="premium-btn nav-action-btn ms-3">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-canvas-section d-flex align-items-center relative-overflow">
+        <div class="background-particle-field"></div>
+        <div class="container position-relative dynamic-z">
+            <div class="row align-items-center min-vh-85">
+                <div class="col-lg-6 hero-text-engine" data-aos="fade-right" data-aos-duration="1200">
+                    <span class="badge premium-sub-tag mb-3"><i class="fas fa-gem"></i> The Ultimate Organic Standard</span>
+                    <h1 class="display-3 luxury-heading hero-title">Freshness Delivered <br>To Your <span class="gradient-text">Doorstep</span></h1>
+                    <p class="lead hero-subtitle my-4">Over 1000+ Premium Grocery Products curated directly from organic farmlands across the globe at competitive rates.</p>
+                    <div class="hero-action-cluster d-flex flex-wrap gap-3">
+                        <a href="#shop" class="action-glow-btn text-decoration-none">Shop Now <i class="fas fa-arrow-right ms-2"></i></a>
+                        <a href="#categories" class="action-secondary-btn text-decoration-none">Explore Categories</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 position-relative hero-interactive-visual mt-5 mt-lg-0" data-aos="zoom-in-up" data-aos-duration="1500">
+                    <div class="hero-main-showcase-card custom-glass-panel">
+                        <div class="floating-asset asset-1"><img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=300&q=80" alt="Premium Tomato" class="img-fluid rounded-circle float-img"></div>
+                        <div class="floating-asset asset-2"><img src="https://images.unsplash.com/photo-1550258987-190a2d41a8ba?auto=format&fit=crop&w=300&q=80" alt="Premium Pineapple" class="img-fluid rounded-circle float-img"></div>
+                        <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80" alt="Luxury Grocery Basket" class="img-fluid hero-central-img rounded-4 shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-wave-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+    </section>
+
+    <section id="categories" class="category-architecture-section py-5 section-delimiter">
+        <div class="container py-4">
+            <div class="row mb-5 text-center">
+                <div class="col-lg-6 mx-auto">
+                    <h2 class="section-lux-title" data-aos="fade-up">Curated Architecture</h2>
+                    <p class="text-muted" data-aos="fade-up" data-aos-delay="100">Browse through top-tier premium market classifications.</p>
+                </div>
+            </div>
+            <div class="row g-4 justify-content-center" id="categories-injection-flow">
+                </div>
+        </div>
+    </section>
+
+    <section id="shop" class="shop-engine-section py-5 relative-overflow">
+        <div class="container py-4">
+            <div class="row mb-5 align-items-end">
+                <div class="col-md-6">
+                    <h2 class="section-lux-title" data-aos="fade-right">The Marketplace</h2>
+                    <p class="text-muted" data-aos="fade-right" data-aos-delay="100">Dynamic parametric filtering for luxury provisions.</p>
+                </div>
+                <div class="col-md-6 d-flex flex-wrap justify-content-md-end gap-2" data-aos="fade-left">
+                    <select class="form-select filter-select-control custom-glass-panel" id="categoryFilterEngine">
+                        <option value="All">All Categories</option>
+                        <option value="Fresh Fruits">Fresh Fruits</option>
+                        <option value="Vegetables">Vegetables</option>
+                        <option value="Dairy">Dairy</option>
+                        <option value="Bakery">Bakery & Meat</option>
+                        <option value="Household">Household & Living</option>
+                    </select>
+                    <select class="form-select filter-select-control custom-glass-panel" id="sortEngine">
+                        <option value="default">Sort: Recommended</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Top Rated</option>
+                    </select>
+                </div>
+            </div>
+            <div class="row g-4" id="marketplace-grid-injector">
+                </div>
+        </div>
+    </section>
+
+    <section id="offers" class="luxury-offers-section py-5 custom-gradient-bg border-top border-bottom text-white">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
+                    <span class="badge bg-danger mb-3 px-3 py-2 text-uppercase tracking-wider">Limited Time Luxury Value</span>
+                    <h2 class="display-4 fw-bold mb-3">Epic Weekend Flash Sale</h2>
+                    <p class="lead text-white-50 mb-4">Unlock premium tier goods with massive pricing write-offs up to 50% down. Certified organic freshness guaranteed.</p>
+                    <div class="d-flex gap-3 countdown-clock-cluster" id="countdownContainer">
+                        <div class="time-block custom-glass-panel p-3 text-center rounded-3 min-w-80">
+                            <span class="d-block display-6 fw-bold" id="cd-hours">00</span>
+                            <small class="text-uppercase text-white-50 font-xs">Hours</small>
+                        </div>
+                        <div class="time-block custom-glass-panel p-3 text-center rounded-3 min-w-80">
+                            <span class="d-block display-6 fw-bold" id="cd-mins">00</span>
+                            <small class="text-uppercase text-white-50 font-xs">Mins</small>
+                        </div>
+                        <div class="time-block custom-glass-panel p-3 text-center rounded-3 min-w-80">
+                            <span class="d-block display-6 fw-bold" id="cd-secs">00</span>
+                            <small class="text-uppercase text-white-50 font-xs">Secs</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="promo-bogo-card custom-glass-panel p-5 text-center position-relative overflow-hidden rounded-4 border-white-10 shadow-lg">
+                        <div class="absolute-blur-blob"></div>
+                        <h3 class="text-warning fw-bold mb-2">BUY 1 GET 1 FREE</h3>
+                        <p class="mb-4">Applicable on all premium imported bakery & dairy goods this week.</p>
+                        <a href="#shop" class="btn btn-light btn-lg rounded-pill fw-bold dynamic-transition px-5 shadow">Claim Offer Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services-architecture-section py-5">
+        <div class="container py-4">
+            <div class="row mb-5 text-center">
+                <div class="col-lg-6 mx-auto">
+                    <h2 class="section-lux-title" data-aos="fade-up">Enterprise Operations</h2>
+                    <p class="text-muted" data-aos="fade-up" data-aos-delay="100">Why world-class consumers align their sourcing matrices with Raza Mart.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-lux-card text-center p-4 custom-glass-panel rounded-4">
+                        <div class="icon-frame mb-3"><i class="fas fa-leaf text-success fa-2x"></i></div>
+                        <h4>Farm-Fresh Sourcing</h4>
+                        <p class="text-muted">Direct high-velocity processing from certified organic agrarian networks directly to you.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-lux-card text-center p-4 custom-glass-panel rounded-4">
+                        <div class="icon-frame mb-3"><i class="fas fa-truck-fast text-primary fa-2x"></i></div>
+                        <h4>Cold-Chain Logistics</h4>
+                        <p class="text-muted">Advanced temperature-controlled distribution fleets preserving chemical-free structural integrity.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-lux-card text-center p-4 custom-glass-panel rounded-4">
+                        <div class="icon-frame mb-3"><i class="fas fa-shield-check text-warning fa-2x"></i></div>
+                        <h4>Premium Assurance</h4>
+                        <p class="text-muted">Strict multi-tier inspections processing quality testing verification on all supply protocols.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="track" class="order-tracking-matrix py-5 custom-light-bg border-top">
+        <div class="container py-4">
+            <div class="row mb-5 text-center">
+                <div class="col-lg-6 mx-auto">
+                    <h2 class="section-lux-title" data-aos="fade-up">Telemetry Control</h2>
+                    <p class="text-muted" data-aos="fade-up" data-aos-delay="100">Real-time status updates via enterprise asset tracking pipelines.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="custom-glass-panel p-4 p-md-5 rounded-4 border shadow-sm mb-4" data-aos="fade-up">
+                        <form id="trackingControlEngineForm" class="row g-3">
+                            <div class="col-md-8">
+                                <label class="form-label small fw-bold text-muted">Order Serial Sequence / Tracking Reference ID</label>
+                                <input type="text" class="form-control custom-input-field" id="trackInputId" placeholder="e.g., RZ-98472-LHR" required>
+                            </div>
+                            <div class="col-md-4 d-flex align-items-end">
+                                <button type="submit" class="premium-btn w-100 py-2-5"><i class="fas fa-satellite-dish me-2"></i> Query Matrix</button>
+                            </div>
+                        </form>
+                        <div id="trackingTelemetryOutput" class="mt-5 pt-3 d-none">
+                            <hr class="my-4">
+                            <div class="d-flex justify-content-between align-items-center mb-4 flex-wrap gap-2">
+                                <div>
+                                    <span class="text-muted small">Tracking Reference:</span>
+                                    <h5 class="fw-bold text-dark m-0" id="telemetryOrderIdDisplay">RZ-98472-LHR</h5>
+                                </div>
+                                <div class="text-md-end">
+                                    <span class="text-muted small">Estimated Arrival Vector:</span>
+                                    <h5 class="fw-bold text-success m-0" id="telemetryEtaDisplay">Within 45 Minutes</h5>
+                                </div>
+                            </div>
+                            <div class="tracking-pipeline-progress-bar-wrapper position-relative my-5">
+                                <div class="progress progress-pipeline-track bg-light h-6">
+                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-success w-50" role="progressbar" id="telemetryProgressBar"></div>
+                                </div>
+                                <div class="pipeline-nodes-container d-flex justify-content-between position-absolute w-100 top-50 translate-middle-y">
+                                    <div class="node-milestone active-node text-center" title="Order Received">
+                                        <div class="node-dot shadow-sm"><i class="fas fa-file-invoice"></i></div>
+                                        <span class="node-label d-none d-md-block small mt-2">Received</span>
+                                    </div>
+                                    <div class="node-milestone active-node text-center" title="Packing Processing">
+                                        <div class="node-dot shadow-sm"><i class="fas fa-box-open"></i></div>
+                                        <span class="node-label d-none d-md-block small mt-2">Packing</span>
+                                    </div>
+                                    <div class="node-milestone text-center text-muted" title="Out for Logistics Distribution">
+                                        <div class="node-dot shadow-sm"><i class="fas fa-shipping-fast"></i></div>
+                                        <span class="node-label d-none d-md-block small mt-2">Transit</span>
+                                    </div>
+                                    <div class="node-milestone text-center text-muted" title="Delivered and Verified">
+                                        <div class="node-dot shadow-sm"><i class="fas fa-home"></i></div>
+                                        <span class="node-label d-none d-md-block small mt-2">Delivered</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dispatcher-sub-card custom-glass-panel p-3 rounded border mt-4 d-flex align-items-center gap-3 bg-white-50">
+                                <div class="avatar-frame rounded-circle bg-light p-2"><i class="fas fa-user-helmet-safety fa-2x text-dark"></i></div>
+                                <div>
+                                    <h6 class="fw-bold mb-0 text-dark">Logistics Courier Unit: Muhammad Amjad</h6>
+                                    <span class="text-muted small"><i class="fas fa-mobile-alt me-1"></i> Contact Route Secured via System</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="checkout-section" class="checkout-settlement-architecture py-5 d-none">
+        <div class="container py-4">
+            <div class="row g-4">
+                <div class="col-lg-7">
+                    <div class="custom-glass-panel p-4 p-md-5 rounded-4 border shadow-sm">
+                        <h3 class="fw-bold mb-4 tracking-tight text-dark">Consignment Settlement Routing</h3>
+                        <form id="checkoutProcessingEngineForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-muted">Legal Full Name</label>
+                                    <input type="text" class="form-control custom-input-field" required placeholder="Hamid Raza">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-muted">Communication Phone Vector</label>
+                                    <input type="tel" class="form-control custom-input-field" required placeholder="03704083456">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label small fw-bold text-muted">Secure Email Vector</label>
+                                    <input type="email" class="form-control custom-input-field" required placeholder="h.raza@razamart.domain">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label small fw-bold text-muted">Physical Geolocation Target Delivery Address</label>
+                                    <input type="text" class="form-control custom-input-field" required placeholder="Raza Mart, Gulshan Ali Colony, Airport Road, Lahore Cantt">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-muted">Metropolitan Jurisdiction City</label>
+                                    <input type="text" class="form-control custom-input-field" value="Lahore" readonly>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-muted">Postal Index Code</label>
+                                    <input type="text" class="form-control custom-input-field" placeholder="54000">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-muted">Preferred Delivery Windows</label>
+                                    <select class="form-select custom-input-field">
+                                        <option>9 AM – 11 AM (Early Operations)</option>
+                                        <option selected>11 AM – 1 PM (Standard Midday)</option>
+                                        <option>1 PM – 3 PM (Afternoon Fleet)</option>
+                                        <option>5 PM – 7 PM (Sunset Courier)</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label small fw-bold text-muted">Sourcing Delivery Framework Matrix</label>
+                                    <select class="form-select custom-input-field" id="deliveryTypeEngineSelector">
+                                        <option value="300" selected>Standard Premium Processing (Rs. 300)</option>
+                                        <option value="600">Express Bullet Telemetry (Rs. 600)</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label small fw-bold text-muted">Settlement Payment Gateway Framework Protocol</label>
+                                    <div class="row g-2">
+                                        <div class="col-md-4">
+                                            <input type="radio" class="btn-check" name="payGateway" id="payCOD" checked>
+                                            <label class="btn btn-outline-dark w-100 py-3 rounded text-center small" for="payCOD"><i class="fas fa-hand-holding-usd d-block mb-1 fa-lg"></i> Cash On Delivery</label>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <input type="radio" class="btn-check" name="payGateway" id="payCard">
+                                            <label class="btn btn-outline-dark w-100 py-3 rounded text-center small" for="payCard"><i class="far fa-credit-card d-block mb-1 fa-lg"></i> Credit / Debit Card</label>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <input type="radio" class="btn-check" name="payGateway" id="payMobile">
+                                            <label class="btn btn-outline-dark w-100 py-3 rounded text-center small" for="payMobile"><i class="fas fa-wallet d-block mb-1 fa-lg"></i> EasyPaisa / JazzCash</label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="submit" class="premium-btn w-100 py-3 mt-4 text-uppercase tracking-wider fw-bold">Execute Financial Sourcing Settlement Matrix</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-5">
+                    <div class="custom-glass-panel p-4 rounded-4 border sticky-top top-100 shadow-sm">
+                        <h4 class="fw-bold mb-3 text-dark">Consignment Pipeline Summary</h4>
+                        <div id="checkoutSummaryInventoryList" class="max-h-300 overflow-y-auto mb-3">
+                            </div>
+                        <hr>
+                        <div class="d-flex justify-content-between mb-2"><span class="text-muted">Dynamic Net Provision Subtotal:</span><span class="fw-bold text-dark" id="chkSubtotal">Rs. 0</span></div>
+                        <div class="d-flex justify-content-between mb-2"><span class="text-muted">Logistics Distribution Freight:</span><span class="fw-bold text-dark" id="chkDelivery">Rs. 300</span></div>
+                        <div class="d-flex justify-content-between mb-2"><span class="text-muted">Corporate Regulatory Tax Assessment (Tariff 5%):</span><span class="fw-bold text-dark" id="chkTax">Rs. 0</span></div>
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center mb-0"><span class="h5 fw-bold text-dark mb-0">Aggregate Execution Total:</span><span class="h4 fw-bold text-success mb-0" id="chkGrandTotal">Rs. 0</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="corporate-governance-about py-5 relative-overflow border-top">
+        <div class="container py-4">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <span class="badge bg-success bg-opacity-10 text-success px-3 py-2 rounded mb-3 fw-bold">Corporate Matrix Identity</span>
+                    <h2 class="display-5 fw-bold mb-4 text-dark">Setting the Global Sourcing Paradigm at Raza Mart</h2>
+                    <p class="text-secondary leading-relaxed mb-3">Under the executive chairmanship of <strong>Hamid Raza</strong>, Raza Mart operations leverage standard technology configurations, real-time spatial logistics, and organic processing validation protocols to service enterprise delivery pipelines throughout Pakistan.</p>
+                    <p class="text-secondary leading-relaxed mb-4">Our objective focuses on optimizing cold-chain delivery infrastructures, giving civilian and enterprise consumer nodes uncompromised access to fresh agriculture and global imports at hyper-calibrated micro-pricing scales.</p>
+                    <div class="row g-3 border-top pt-4">
+                        <div class="col-sm-6">
+                            <h6 class="fw-bold text-dark"><i class="fas fa-eye text-success me-2"></i> Operational Vision Matrix</h6>
+                            <p class="small text-muted mb-0">Pioneering sustainable agronomy cold logistics chains across metropolitan zones.</p>
+                        </div>
+                        <div class="col-sm-6">
+                            <h6 class="fw-bold text-dark"><i class="fas fa-bullseye text-success me-2"></i> Precision Mission Directive</h6>
+                            <p class="small text-muted mb-0">Enabling premium provision sourcing arrays under strict automated tracking paradigms.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <div class="spatial-map-wrapper rounded-4 overflow-hidden shadow-lg border">
+                        <iframe class="w-100 min-h-350 border-0 m-0 p-0" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.5583908852366!2d74.3824838!3d31.5088235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391905f569b8ef8b%3A0x633d711f5fae8fa6!2sAirport%20Rd%2C%20Lahore%20Cantt.%2C%20Lahore%2C%20Punjab!5e0!3m2!1sen!2spk!4v1700000000000!5m2!1sen!2spk" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        <div class="map-action-bar p-3 bg-dark d-flex justify-content-between align-items-center flex-wrap gap-2 text-white">
+                            <div>
+                                <small class="text-white-50 d-block">Corporate Sourcing Nexus HQ:</small>
+                                <span class="small fw-bold text-truncate max-w-250 d-inline-block">Airport Road, Lahore Cantt, Pakistan</span>
+                            </div>
+                            <a href="https://maps.google.com" target="_blank" class="btn btn-success btn-sm px-3 rounded-pill fw-bold text-white small dynamic-transition"><i class="fas fa-location-arrow me-1"></i> Engage Navigation Routing</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="auth-section" class="identity-access-auth py-5 custom-gradient-bg bg-dark text-white border-top border-bottom">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-md-10 col-lg-6">
+                    <div class="custom-glass-panel p-4 p-md-5 rounded-4 border border-white-10 text-center shadow-lg" data-aos="zoom-in">
+                        <ul class="nav nav-pills justify-content-center mb-4 border-bottom border-white-10 pb-3 gap-2" id="authTabs" role="tablist">
+                            <li class="nav-item" role="presentation"><button class="nav-link active rounded-pill px-4 text-white fw-bold active-pill-lux" id="login-tab" data-bs-toggle="tab" data-bs-target="#loginPanel" type="button">Secure Portal Access</button></li>
+                            <li class="nav-item" role="presentation"><button class="nav-link rounded-pill px-4 text-white fw-bold active-pill-lux" id="register-tab" data-bs-toggle="tab" data-bs-target="#registerPanel" type="button">Provision New Node Account</button></li>
+                        </ul>
+                        <div class="tab-content text-start text-white" id="authTabsContent">
+                            <div class="tab-pane fade show active" id="loginPanel" role="tabpanel">
+                                <form id="systemLoginExecutionEngineForm">
+                                    <div class="mb-3">
+                                        <label class="form-label small text-white-50">Sourcing Identity Email Pointer</label>
+                                        <input type="email" class="form-control bg-transparent text-white border-white-20 custom-focus-lux" placeholder="consumer@razamart.domain" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label small text-white-50">Identity Verification Key Cipher (Password)</label>
+                                        <input type="password" class="form-control bg-transparent text-white border-white-20 custom-focus-lux" placeholder="••••••••••••" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-success w-100 py-2-5 rounded-pill fw-bold text-white mt-3 shadow-lg border-0 bg-gradient-lux">Authenticate Profile Vector</button>
+                                </form>
+                            </div>
+                            <div class="tab-pane fade" id="registerPanel" role="tabpanel">
+                                <form id="systemRegisterExecutionEngineForm">
+                                    <div class="mb-3">
+                                        <label class="form-label small text-white-50">Full Consumer Identity Designation Name</label>
+                                        <input type="text" class="form-control bg-transparent text-white border-white-20 custom-focus-lux" placeholder="Hamid Raza" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label small text-white-50">Secure Communication Telemetry Number</label>
+                                        <input type="tel" class="form-control bg-transparent text-white border-white-20 custom-focus-lux" placeholder="03704083456" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label small text-white-50">Target Sourcing Email Pointer</label>
+                                        <input type="email" class="form-control bg-transparent text-white border-white-20 custom-focus-lux" placeholder="h.raza@razamart.domain" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label class="form-label small text-white-50">Initialize Access Key Cipher (Password)</label>
+                                        <input type="password" class="form-control bg-transparent text-white border-white-20 custom-focus-lux" placeholder="••••••••••••" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary w-100 py-2-5 rounded-pill fw-bold text-white mt-3 shadow-lg border-0 bg-gradient-lux-blue">Instantiate Node Architecture</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="communication-grid-contact-nexus py-5 bg-light border-bottom">
+        <div class="container py-4">
+            <div class="row mb-5 text-center">
+                <div class="col-lg-6 mx-auto">
+                    <h2 class="section-lux-title" data-aos="fade-up">Communications Hub</h2>
+                    <p class="text-muted" data-aos="fade-up" data-aos-delay="100">Secure pipeline nodes connecting consumers directly to executive escalation channels.</p>
+                </div>
+            </div>
+            <div class="row g-4 align-items-stretch">
+                <div class="col-lg-5" data-aos="fade-right">
+                    <div class="custom-glass-panel p-4 h-100 rounded-4 border shadow-sm bg-white">
+                        <h4 class="fw-bold mb-4 text-dark">Executive Intercept Array</h4>
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="contact-icon-box p-3 rounded bg-success bg-opacity-10 text-success"><i class="fas fa-headset fa-xl"></i></div>
+                            <div>
+                                <small class="text-muted d-block small">Corporate Support Desk Operations</small>
+                                <span class="fw-bold text-dark">03704083456</span>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="contact-icon-box p-3 rounded bg-primary bg-opacity-10 text-primary"><i class="fab fa-whatsapp fa-xl"></i></div>
+                            <div>
+                                <small class="text-muted d-block small">Instant WhatsApp Pipeline Interface</small>
+                                <a href="https://wa.me/923704083456" target="_blank" class="fw-bold text-primary text-decoration-none">+92 370 4083456</a>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 mb-4">
+                            <div class="contact-icon-box p-3 rounded bg-warning bg-opacity-10 text-warning"><i class="fas fa-envelope-open-text fa-xl"></i></div>
+                            <div>
+                                <small class="text-muted d-block small">Secure Email Interface Vector</small>
+                                <span class="fw-bold text-dark">support@razamart.domain</span>
+                            </div>
+                        </div>
+                        <hr class="my-4">
+                        <h6 class="fw-bold text-dark mb-2">Operational Windows Scheduling Matrix</h6>
+                        <p class="small text-muted mb-0">Automated Logistics & Marketplace Sourcing: 24 / 7 / 365 Processing.<br>Executive Administration Nodes: 0900 Hours – 2100 Hours PKT.</p>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="custom-glass-panel p-4 p-md-5 h-100 rounded-4 border shadow-sm bg-white">
+                        <h4 class="fw-bold mb-4 text-dark">Transmission Input Terminal</h4>
+                        <form id="contactTerminalTransmissionEngineForm">
+                            <div class="row g-3">
+                                <div class="col-md-6"><label class="form-label small text-muted fw-bold">Designation Identity Name</label><input type="text" class="form-control custom-input-field" required placeholder="Hamid Raza"></div>
+                                <div class="col-md-6"><label class="form-label small text-muted fw-bold">Communication Target Email</label><input type="email" class="form-control custom-input-field" required placeholder="h.raza@razamart.domain"></div>
+                                <div class="col-12"><label class="form-label small text-muted fw-bold">Transmission System Subject Node</label><input type="text" class="form-control custom-input-field" required placeholder="Enterprise Logistics Pipeline Query"></div>
+                                <div class="col-12"><label class="form-label small text-muted fw-bold">Message Content Stream Payload</label><textarea class="form-control custom-input-field" rows="4" required placeholder="Type the structural body data payload details..."></textarea></div>
+                            </div>
+                            <button type="submit" class="premium-btn py-2-5 px-5 mt-4 text-uppercase tracking-wider fw-bold">Transmit Payload Array</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="global-enterprise-footer bg-dark text-white pt-5 pb-3">
+        <div class="container pt-4">
+            <div class="row g-4 border-bottom border-white-10 pb-5">
+                <div class="col-lg-4">
+                    <h3 class="fw-bold text-white mb-3 tracking-tight">RAZA <span class="text-success">MART</span></h3>
+                    <p class="text-white-50 small leading-relaxed mb-4">A high-velocity premium grocery ecosystem. Integrating state-of-the-art logistics telemetry matrices with pure earth-born natural organics to build the premier marketplace standard.</p>
+                    <div class="d-flex gap-2 social-vector-cluster">
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle p-2 display-inline-flex justify-content-center align-items-center w-35 h-35" title="Facebook Vector"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle p-2 display-inline-flex justify-content-center align-items-center w-35 h-35" title="Twitter Vector"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle p-2 display-inline-flex justify-content-center align-items-center w-35 h-35" title="Instagram Vector"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-light btn-sm rounded-circle p-2 display-inline-flex justify-content-center align-items-center w-35 h-35" title="LinkedIn Vector"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2 ms-lg-auto">
+                    <h6 class="text-uppercase tracking-wider fw-bold text-white mb-3 small">Sourcing Domains</h6>
+                    <ul class="list-unstyled footer-routing-links small text-white-50">
+                        <li class="mb-2"><a href="#shop" class="text-decoration-none text-white-55 text-hover-white">Organic Fruits</a></li>
+                        <li class="mb-2"><a href="#shop" class="text-decoration-none text-white-55 text-hover-white">Farm Vegetables</a></li>
+                        <li class="mb-2"><a href="#shop" class="text-decoration-none text-white-55 text-hover-white">Dairy Products</a></li>
+                        <li class="mb-2"><a href="#shop" class="text-decoration-none text-white-55 text-hover-white">Premium Bakery</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3 col-lg-2">
+                    <h6 class="text-uppercase tracking-wider fw-bold text-white mb-3 small">Platform Nodes</h6>
+                    <ul class="list-unstyled footer-routing-links small text-white-50">
+                        <li class="mb-2"><a href="#track" class="text-decoration-none text-white-55 text-hover-white">Telemetry Tracking</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none text-white-55 text-hover-white">Operations Array</a></li>
+                        <li class="mb-2"><a href="#auth-section" class="text-decoration-none text-white-55 text-hover-white">Identity Access</a></li>
+                        <li class="mb-2"><a href="#about" class="text-decoration-none text-white-55 text-hover-white">Corporate HQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <h6 class="text-uppercase tracking-wider fw-bold text-white mb-3 small">Executive HQ Coordinates</h6>
+                    <address class="text-white-50 small not-italic leading-relaxed">
+                        <strong>Raza Mart Operations</strong><br>
+                        Gulshan Ali Colony, Airport Road,<br>
+                        Lahore Cantt, Punjab, Pakistan.<br>
+                        <abbr title="Phone Vector Interface" class="text-decoration-none text-white-50">P:</abbr> 03704083456
+                    </address>
+                </div>
+            </div>
+            <div class="row pt-3 align-items-center small text-white-50">
+                <div class="col-md-6 text-center text-md-start mb-2 mb-md-0">&copy; 2026 Raza Mart Enterprise Infrastructure Platform. All Engineering Safeguards Reserved.</div>
+                <div class="col-md-6 text-center text-md-end footer-legal-meta-links">
+                    <a href="#" class="text-decoration-none text-white-50 text-hover-white me-3">Privacy Framework</a>
+                    <a href="#" class="text-decoration-none text-white-50 text-hover-white me-3">Terms of Procurement</a>
+                    <a href="#" class="text-decoration-none text-white-50 text-hover-white">SLA Metrics</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="offcanvas offcanvas-end custom-glass-offcanvas" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header border-bottom border-white-10">
+            <h5 class="offcanvas-title fw-bold text-dark" id="cartOffcanvasLabel"><i class="fas fa-shopping-bag text-success me-2"></i> Your Sourcing Pipeline</h5>
+            <button type="button" class="btn-close text-reset custom-drawer-close" data-bs-canvas="offcanvas" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column h-100 p-4">
+            <div class="cart-items-dynamic-flow-area flex-grow-1 overflow-y-auto" id="cartRealtimeOutputCluster">
+                <div class="text-center py-5 text-muted null-payload-message" id="cartNullPayloadMessage">
+                    <i class="fas fa-basket-shopping fa-3x mb-3 text-light-dark"></i>
+                    <p class="mb-0">Your pipeline is currently void of provisions.</p>
+                </div>
+            </div>
+            <div class="cart-monetary-settlement-calculation-matrix border-top pt-4 bg-transparent mt-auto">
+                <div class="d-flex justify-content-between mb-2"><span class="text-muted small">Items Current Subtotal:</span><span class="fw-bold text-dark" id="cartCalculatedSubtotal">Rs. 0</span></div>
+                <div class="d-flex justify-content-between mb-3"><span class="text-muted small">Estimated Regulatory Tariff & Freight:</span><span class="text-success small fw-bold">Calculated At Checkout</span></div>
+                <button class="premium-btn w-100 py-3 text-uppercase tracking-wider fw-bold text-center text-decoration-none mb-2 d-block" id="cartExecuteCheckoutActionTriggerButton">Forward To Execution Sourcing</button>
+                <button class="btn btn-outline-secondary btn-sm w-100 rounded-pill py-2 text-uppercase font-xs tracking-wider" data-bs-dismiss="offcanvas">Continue Marketplace Navigation</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade custom-glass-modal" id="searchModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-white-10 shadow-2xl rounded-4">
+                <div class="modal-body p-4 p-md-5">
+                    <div class="d-flex align-items-center mb-4 border-bottom pb-3">
+                        <i class="fas fa-search text-muted fa-lg me-3"></i>
+                        <input type="text" class="form-control border-0 bg-transparent text-dark shadow-none form-control-lg p-0 font-outfit" id="liveSearchEngineInputField" placeholder="Type core signature keyword parameters to locate provisions live...">
+                        <button type="button" class="btn-close ms-2" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="live-search-telemetry-status-feedback-subtext text-muted small mb-3" id="liveSearchEngineStatusFeedback">Enter query data stream to initiate search routing matrix matching index.</div>
+                    <div class="row g-2 max-h-350 overflow-y-auto" id="liveSearchEngineResultsPayloadContainer">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade custom-glass-modal" id="quickViewInspectionModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-white-10 rounded-4 shadow-2xl">
+                <div class="modal-body p-4 p-md-5 position-relative">
+                    <button type="button" class="btn-close position-absolute top-0 end-0 m-4 shadow-none border-0" data-bs-dismiss="modal" aria-label="Close"></button>
+                    <div class="row g-4" id="quickViewInspectionModalTargetPayloadRenderContainer">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
